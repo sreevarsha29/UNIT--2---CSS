@@ -1,47 +1,76 @@
-body {
+/* Page style */
+body{
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    margin: 0;
-    padding: 20px;
-    text-align: center;
+    background-color:#f2f2f2;
+    margin:0;
+    text-align:center;
 }
 
-nav {
-    background-color: #2c3e50;
-    padding: 12px;
+/* Navigation bar */
+nav{
+    background-color:#34495e;
+    padding:12px;
 }
 
-nav a {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    margin: 0 15px;
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    margin:10px;
 }
 
-nav a:hover {
-    color: #f1c40f;
+nav a:hover{
+    color:yellow;
 }
 
-hr {
-    margin: 15px 0;
+/* Table animation */
+.category-table{
+    width:50%;
+    margin:40px auto;
+    border-collapse:collapse;
+
+    animation: fadeIn 1.5s ease-in-out;
 }
 
-ol {
-    width: 40%;
-    margin: 30px auto;
-    padding: 20px;
-    background-color: white;
-    border-radius: 8px;
-    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
-    text-align: left;
+/* Header */
+.category-table th{
+    background-color:#34495e;
+    color:white;
+    padding:12px;
 }
 
-ol li {
-    margin: 10px 0;
-    font-size: 16px;
+/* Table cells */
+.category-table td{
+    padding:12px;
+    border:1px solid #333;
 }
 
-ol li:hover {
-    color: #e67e22;
-    cursor: pointer;
+/* Row hover animation */
+.category-table tr:hover{
+    background-color:#dfe6e9;
+    transform: scale(1.02);
+    transition:0.3s;
+}
+
+/* Link style */
+.category-table a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+}
+
+.category-table a:hover{
+    color:blue;
+}
+
+/* Animation keyframes */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
 }

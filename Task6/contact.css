@@ -1,46 +1,57 @@
-body {
+/* Page style */
+body{
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    margin: 0;
-    padding: 20px;
-    text-align: center;
+    margin:0;
+    text-align:center;
+    background: linear-gradient(to right,#e3f2fd,#ffffff);
 }
 
-nav {
-    background-color: #2c3e50;
-    padding: 12px;
+/* Navigation bar */
+nav{
+    background-color:#34495e;
+    padding:12px;
 }
 
-nav a {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    margin: 0 15px;
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    margin:12px;
 }
 
-nav a:hover {
-    color: #f1c40f;
+nav a:hover{
+    color:yellow;
 }
 
-hr {
-    margin: 15px 0;
+/* Contact information box */
+p{
+    font-size:18px;
+    width:40%;
+    margin:40px auto;
+    padding:20px;
+    background-color:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+
+    animation: fadeIn 1.5s ease;
 }
 
-p {
-    font-size: 16px;
-    line-height: 1.8;
+/* Thank you message */
+center p{
+    background:none;
+    box-shadow:none;
+    font-size:20px;
+    color:#2c3e50;
 }
 
-p b {
-    font-size: 18px;
-    color: #2c3e50;
-}
-
-body > p {
-    background-color: white;
-    width: 40%;
-    margin: 30px auto;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
 }

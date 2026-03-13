@@ -1,58 +1,89 @@
-body {
+/* Page background */
+body{
     font-family: Arial, sans-serif;
-    background-color: #f2f6fc;
-    margin: 0;
-    padding: 0;
-    text-align: center;
+    margin:0;
+    text-align:center;
+    color:white;
+
+    background-image:url("https://www.topmastersineducation.com/wp-content/uploads/2020/05/10-Universities-and-Colleges-With-Beautiful-or-Unusual-Libraries.jpg");
+    background-size:cover;
+    background-position:center;
 }
 
-nav {
-    background-color: #2c3e50;
-    padding: 12px;
+/* Navigation bar */
+nav{
+    background-color:rgba(0,0,0,0.7);
+    padding:15px;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 15px;
-    font-weight: bold;
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    margin:15px;
+    font-weight:bold;
 }
 
-nav a:hover {
-    color: #f1c40f;
+nav a:hover{
+    color:yellow;
 }
 
-h2 {
-    color: #2c3e50;
-    margin-top: 20px;
+/* Heading animation */
+h2{
+    margin-top:40px;
+    font-size:35px;
+    animation: slideDown 1.5s ease;
 }
 
-h3 {
-    color: #34495e;
+/* Paragraph animation */
+p{
+    font-size:18px;
+    width:60%;
+    margin:auto;
+    animation: fadeIn 2s ease;
 }
 
-p {
-    font-size: 16px;
-    width: 70%;
-    margin: 10px auto;
+/* Library rules box */
+ul{
+    list-style-position:inside;
+    font-size:18px;
+    background-color:rgba(0,0,0,0.6);
+    width:300px;
+    margin:20px auto;
+    padding:15px;
+    border-radius:10px;
+
+    animation: fadeIn 2.5s ease;
 }
 
-ul {
-    list-style-type: square;
-    padding: 0;
+/* Image style */
+img{
+    margin-top:20px;
+    border-radius:10px;
+    transition: transform 0.4s;
 }
 
-ul li {
-    margin: 8px 0;
-    font-size: 15px;
+img:hover{
+    transform: scale(1.1);
 }
 
-img {
-    margin-top: 20px;
-    border-radius: 8px;
-    box-shadow: 0px 4px 10px gray;
+/* Animations */
+@keyframes slideDown{
+    from{
+        transform:translateY(-50px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
 }
 
-hr {
-    margin: 0;
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
 }
